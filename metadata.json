@@ -1,0 +1,6 @@
+{
+  "name": "SOCI SARL",
+  "description": "La SOlution de vos Conceptions Industrielles — Bureau d'études en génie civil, conception industrielle et formations pratiques en logiciels (Revit, Robot Structural Analysis, Lumion) à Douala, Yaoundé et en ligne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
